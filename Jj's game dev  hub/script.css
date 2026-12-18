@@ -1,0 +1,284 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: #080b18;
+color: white;
+font-family: 'Poppins', sans-serif;
+overflow-x: hidden;
+}
+
+/* HEADER */
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 22px 8%;
+background: rgba(13, 17, 38, 0.95);
+border-bottom: 1px solid #24264b;
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+header h2 {
+font-family: 'Orbitron', sans-serif;
+font-size: 20px;
+}
+
+header h2 span {
+color: #a855f7;
+}
+
+nav a {
+color: #c4c7df;
+text-decoration: none;
+margin-left: 25px;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: #a855f7;
+}
+
+/* HERO SECTION */
+
+.hero {
+min-height: 600px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 100px 20px;
+
+background:
+radial-gradient(circle at 20% 30%, #5825a855, transparent 35%),
+radial-gradient(circle at 80% 70%, #0879d955, transparent 35%),
+linear-gradient(135deg, #080b18, #15102c, #080b18);
+}
+
+.hero h1 {
+font-family: 'Orbitron', sans-serif;
+font-size: clamp(38px, 6vw, 68px);
+line-height: 1.25;
+margin-bottom: 25px;
+text-shadow: 0 0 25px #a855f755;
+}
+
+.hero h1 span {
+color: #a855f7;
+text-shadow: 0 0 25px #a855f7;
+}
+
+.hero p {
+color: #c5c9df;
+max-width: 650px;
+line-height: 1.8;
+margin-bottom: 35px;
+}
+
+/* BUTTON */
+
+.btn {
+display: inline-block;
+background: linear-gradient(90deg, #9333ea, #2563eb);
+color: white;
+padding: 15px 30px;
+border-radius: 10px;
+text-decoration: none;
+font-weight: bold;
+box-shadow: 0 0 25px #9333ea66;
+transition: 0.3s;
+}
+
+.btn:hover {
+transform: translateY(-5px);
+box-shadow: 0 0 35px #9333eaaa;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+padding: 85px 8%;
+text-align: center;
+}
+
+section h2 {
+font-family: 'Orbitron', sans-serif;
+font-size: 30px;
+margin-bottom: 40px;
+color: white;
+}
+
+/* CARDS */
+
+.cards {
+display: flex;
+justify-content: center;
+gap: 25px;
+flex-wrap: wrap;
+}
+
+.card {
+background: linear-gradient(145deg, #171c39, #10152c);
+padding: 35px 25px;
+border-radius: 18px;
+width: 290px;
+border: 1px solid #37305d;
+box-shadow: 0 10px 30px #0005;
+transition: 0.35s;
+position: relative;
+overflow: hidden;
+}
+
+.card::before {
+content: "";
+position: absolute;
+width: 100%;
+height: 3px;
+top: 0;
+left: 0;
+background: linear-gradient(90deg, #a855f7, #06b6d4, #c6f36b);
+}
+
+.card:hover {
+transform: translateY(-12px) scale(1.02);
+border-color: #a855f7;
+box-shadow: 0 15px 40px #9333ea33;
+}
+
+.card h3 {
+color: #c084fc;
+margin-bottom: 15px;
+font-size: 20px;
+}
+
+.card p {
+color: #b8bfd9;
+line-height: 1.8;
+}
+
+/* JOIN SECTION */
+
+#join {
+background:
+radial-gradient(circle at 50% 50%, #39216b55, transparent 65%),
+#0b1020;
+}
+
+form {
+max-width: 450px;
+margin: auto;
+display: flex;
+flex-direction: column;
+gap: 17px;
+}
+
+input, select {
+padding: 16px;
+border-radius: 10px;
+border: 1px solid #39345e;
+background: #171c39;
+color: white;
+font-family: 'Poppins', sans-serif;
+outline: none;
+transition: 0.3s;
+}
+
+input:focus, select:focus {
+border-color: #a855f7;
+box-shadow: 0 0 15px #a855f744;
+}
+
+input::placeholder {
+color: #858ba8;
+}
+
+button {
+padding: 16px;
+border: none;
+border-radius: 10px;
+background: linear-gradient(90deg, #9333ea, #2563eb);
+color: white;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+transform: translateY(-4px);
+box-shadow: 0 0 25px #9333ea99;
+}
+
+#message {
+margin-top: 20px;
+color: #c6f36b;
+}
+
+/* FOOTER */
+
+footer {
+background: #080b18;
+border-top: 1px solid #292443;
+text-align: center;
+padding: 30px;
+color: #9299b6;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+0%, 100% {
+transform: translateY(0);
+}
+
+50% {
+transform: translateY(-10px);
+}
+}
+
+.card:hover h3 {
+text-shadow: 0 0 15px #a855f7;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+header {
+flex-direction: column;
+gap: 20px;
+}
+
+nav a {
+margin: 7px;
+font-size: 13px;
+}
+
+.hero {
+min-height: 500px;
+}
+
+section {
+padding: 60px 5%;
+}
+
+section h2 {
+font-size: 23px;
+}
+
+.card {
+width: 100%;
+}
+}
+
